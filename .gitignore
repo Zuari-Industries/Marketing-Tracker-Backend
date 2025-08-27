@@ -11,9 +11,7 @@ env/
 # Local Flask environment
 .flaskenv
 
-# SQLite DBs
-*.db
-instance/
+
 
 # Local env files
 .env
